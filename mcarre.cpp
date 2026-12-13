@@ -20,5 +20,8 @@ int main() {
     c1.Deplacer('e', 5);  
     c1.Afficher();
 
+    c1.Deplacer(-5, 10);  
+    c1.Afficher();
+
 	return 0;
 }

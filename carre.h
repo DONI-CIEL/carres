@@ -25,4 +25,6 @@ public:
     int GetCote();
 
     void Deplacer(char direction, int saut);
+
+    void Deplacer(int dx, int dy);
 };
