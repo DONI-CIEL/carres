@@ -37,5 +37,12 @@ int main() {
     CCarre c2(5, 10, 15);
     c2.Afficher();   
 
+	cout << "\n--- Allocation dynamique ---" << endl;
+    CCarre* cDyn = new CCarre(25, 35, 60);
+	cDyn->Afficher();
+	cDyn->Deplacer('n', 10);
+    cDyn->Afficher();
+    delete cDyn;
+
 	return 0;
 }
