@@ -16,5 +16,9 @@ int main() {
         << ", sy=" << c1.Getsy()
         << ", cote=" << c1.GetCote() << endl;
 
+    c1.Deplacer('s', 15); 
+    c1.Deplacer('e', 5);  
+    c1.Afficher();
+
 	return 0;
 }

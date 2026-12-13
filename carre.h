@@ -23,4 +23,6 @@ public:
     int Getsy();
 
     int GetCote();
+
+    void Deplacer(char direction, int saut);
 };

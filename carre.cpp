@@ -41,3 +41,25 @@ int CCarre::GetCote()
 {
     return cote;
 }
+
+void CCarre::Deplacer(char direction, int saut)
+{
+    switch (direction)
+    {
+    case 'n': // Nord : Y diminue
+        sy -= saut;
+        break;
+    case 's': // Sud : Y augmente
+        sy += saut;
+        break;
+    case 'o': // Ouest : X diminue
+        sx -= saut;
+        break;
+    case 'e': // Est : X augmente
+        sx += saut;
+        break;
+    default:
+        cout << "Direction invalide !" << endl;
+        break;
+    }
+}
