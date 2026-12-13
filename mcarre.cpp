@@ -23,5 +23,16 @@ int main() {
     c1.Deplacer(-5, 10);  
     c1.Afficher();
 
+	cout << "\n--- Tableau de 4 carrés ---" << endl;
+    CCarre tab[4];
+    for (int i = 0; i < 4; i++) 
+    {
+        tab[i].Setsx(i * 10);
+        tab[i].Setsy(i * 20);
+        tab[i].Setcote(30 + i * 5);
+        tab[i].Afficher();
+    }
+   
+
 	return 0;
 }
