@@ -3,6 +3,20 @@
 
 using namespace std;
 
+CCarre::CCarre()
+{
+    sx = 0;
+    sy = 0;
+    cote = 10;
+}
+
+CCarre::CCarre(int sx1, int sy1, int cote1)
+{
+    sx = sx1;
+    sy = sy1;
+    cote = cote1;
+}
+
 //Mutateur pour sx
 void CCarre::Setsx(int sx1)
 {

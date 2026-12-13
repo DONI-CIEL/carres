@@ -32,7 +32,10 @@ int main() {
         tab[i].Setcote(30 + i * 5);
         tab[i].Afficher();
     }
-   
+
+	cout << "\n--- Constructeur parametre ---" << endl;
+    CCarre c2(5, 10, 15);
+    c2.Afficher();   
 
 	return 0;
 }

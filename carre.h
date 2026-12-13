@@ -7,8 +7,13 @@ class CCarre
 private:
     int sx;   
     int sy;  
-    int cote; 
+    int cote;
+
 public:
+
+    CCarre();
+
+    CCarre(int sx1, int sy1, int cote1);
 
     void Setsx(int sx1);
 
